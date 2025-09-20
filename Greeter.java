@@ -18,6 +18,7 @@ public class Greeter {
 
     return messages.getString("greeting") + ", " + name;
  
+    return messages.getString("greeting") + ", " + name;
   }
 
   public static void main(String[] args) {
