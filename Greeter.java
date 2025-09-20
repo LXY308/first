@@ -16,7 +16,7 @@ public class Greeter {
 
     return messages.getString("greeting") + ", " + name.toUpperCase;
 
-    return messages.getString("greeting") + ", " + +name+;
+    return messages.getString("greeting") + ", " + name;
  
   }
 
